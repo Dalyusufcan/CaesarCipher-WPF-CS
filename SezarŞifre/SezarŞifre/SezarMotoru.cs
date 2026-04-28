@@ -1,10 +1,4 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Diagnostics.Metrics;
-using System.Reflection;
-using System.Text;
-
-namespace wpf
+﻿namespace wpf
 {
 
     class SezarMotoru
