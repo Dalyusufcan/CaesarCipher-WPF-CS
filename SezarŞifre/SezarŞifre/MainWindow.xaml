@@ -236,7 +236,7 @@
             <Border Grid.Column="1" VerticalAlignment="Center"
                     Background="#DBEAFE" CornerRadius="20"
                     Padding="14,5">
-                <TextBlock Text="v1.0" Foreground="#2563EB"
+                <TextBlock Text="v1.1" Foreground="#2563EB"
                            FontSize="11" FontWeight="SemiBold"/>
             </Border>
         </Grid>

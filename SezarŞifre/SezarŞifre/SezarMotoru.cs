@@ -14,11 +14,11 @@
 
 
                 int OffSet;
-                if (char.IsUpper(karakter) == true)
+                if (karakter >= 'A' && karakter <= 'Z')
                 {
                     OffSet = 65;
                 }
-                else if (char.IsLower(karakter) == true)
+                else if (karakter >= 'a' && karakter <= 'z')
                 {
                     OffSet = 97;
                 }
@@ -49,11 +49,11 @@
 
 
                 int OffSet;
-                if (char.IsUpper(karakter) == true)
+                if (karakter >= 'A' && karakter <= 'Z')
                 {
                     OffSet = 65;
                 }
-                else if (char.IsLower(karakter) == true)
+                else if (karakter >= 'a' && karakter <= 'z')
                 {
                     OffSet = 97;
                 }
