@@ -24,8 +24,8 @@ namespace wpf
             return 3;
         }
 
-        private static string FormatEntry(string input, string output)
-            => $"[{DateTime.Now:HH:mm:ss}] {input} -> {output}";
+        private static string FormatEntry(string input, string output, int shift)
+            => $"[{DateTime.Now:HH:mm:ss}][{shift}] {input} -> {output}";
 
 
         private void EncryptButton_Click(object sender, RoutedEventArgs e)
@@ -44,7 +44,7 @@ namespace wpf
             string result = SezarMotoru.Sifrele(inputText, shift);
 
             OutputTextBox.Text = result;
-            EncryptionHistory.Insert(0, FormatEntry(inputText, result));
+            EncryptionHistory.Insert(0, FormatEntry(inputText, result, shift));
         }
 
         private void DecryptButton_Click(object sender, RoutedEventArgs e)
@@ -63,7 +63,7 @@ namespace wpf
             string result = AntiSezarMotoru.AntiSifrele(inputText, shift);
 
             OutputTextBox.Text = result;
-            DecryptionHistory.Insert(0, FormatEntry(inputText, result));
+            DecryptionHistory.Insert(0, FormatEntry(inputText, result, shift));
         }
     }
 }
