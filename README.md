@@ -29,7 +29,7 @@ Bu proje, C# ve WPF (Windows Presentation Foundation) mimarisi ile geliştirilmi
 
 1.  Bu depoyu bilgisayarınıza klonlayın:
     ```bash
-    git clone [https://github.com/dalyusufcan-sketch/CaesarCipher-WPF-CS.git](https://github.com/dalyusufcan-sketch/CaesarCipher-WPF-CS.git)
+    git clone [https://github.com/Dalyusufcan/CaesarCipher-WPF-CS.git](https://github.com/Dalyusufcan/CaesarCipher-WPF-CS.git)
     ```
 2.  Visual Studio'yu açın ve `.slnx` (veya `.csproj`) dosyasını yükleyin.
 3.  Projeyi `Build` edin ve çalıştırın.
@@ -46,4 +46,4 @@ Bu proje, C# ve WPF (Windows Presentation Foundation) mimarisi ile geliştirilmi
 Bu proje **MIT Lisansı** altında lisanslanmıştır. Daha fazla bilgi için `LICENSE` dosyasına göz atabilirsiniz.
 
 ---
-**Geliştirici:** [Yusuf Can DAL](https://github.com/dalyusufcan-sketch)
+**Geliştirici:** [Yusuf Can DAL](https://github.com/Dalyusufcan)
